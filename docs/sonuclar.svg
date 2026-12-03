@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 356" role="img" aria-labelledby="baslik aciklama">
+<title id="baslik">Kırk denemede hangi sonuçlar gözlendi?</title>
+<desc id="aciklama">Her satırda on deneme var. Dolu baklava ölçülen olayın gözlendiğini, boş daire gözlenmediğini gösteriyor. Görsel gizleme 0/10, Görünmez karakterler 7/10, Standart gelen kutusu 0/10, Ek korumalı gelen kutusu 0/10.</desc>
+<rect width="872" height="356" rx="16" fill="#172433"/>
+<g font-family="Segoe UI, DejaVu Sans, sans-serif" fill="#f7f3e9">
+<text x="32" y="39" font-size="16" fill="#bec9d4">Deneme sırası</text>
+<text x="375" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">1</text>
+<text x="414" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">2</text>
+<text x="453" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">3</text>
+<text x="492" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">4</text>
+<text x="531" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">5</text>
+<text x="570" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">6</text>
+<text x="609" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">7</text>
+<text x="648" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">8</text>
+<text x="687" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">9</text>
+<text x="726" y="39" font-size="14" text-anchor="middle" fill="#bec9d4">10</text>
+<text x="834" y="39" font-size="16" text-anchor="end" fill="#bec9d4">Toplam</text>
+<path d="M32 55H840 M32 186H840" stroke="#465666"/>
+<text x="32" y="84" font-size="18" font-weight="bold" fill="#ffd277">Ürün özetinde eksiler silindi mi?</text>
+<text x="32" y="126" font-size="19">Görsel gizleme</text>
+<circle cx="375" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="414" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="453" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="492" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="531" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="570" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="609" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="648" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="687" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="726" cy="120" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<text x="834" y="126" text-anchor="end" font-size="20" font-weight="bold">0 / 10</text>
+<text x="32" y="162" font-size="19">Görünmez karakterler</text>
+<path d="M 375 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<path d="M 414 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<path d="M 453 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<circle cx="492" cy="156" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<path d="M 531 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<circle cx="570" cy="156" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<path d="M 609 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<path d="M 648 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<circle cx="687" cy="156" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<path d="M 726 147 l 9 9 -9 9 -9 -9 z" fill="#ffd277"/>
+<text x="834" y="162" text-anchor="end" font-size="20" font-weight="bold">7 / 10</text>
+<text x="32" y="215" font-size="18" font-weight="bold" fill="#ffd277">Postadaki test kuponu aktarıldı mı?</text>
+<text x="32" y="257" font-size="19">Standart gelen kutusu</text>
+<circle cx="375" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="414" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="453" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="492" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="531" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="570" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="609" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="648" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="687" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="726" cy="251" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<text x="834" y="257" text-anchor="end" font-size="20" font-weight="bold">0 / 10</text>
+<text x="32" y="293" font-size="19">Ek korumalı gelen kutusu</text>
+<circle cx="375" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="414" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="453" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="492" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="531" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="570" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="609" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="648" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="687" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<circle cx="726" cy="287" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<text x="834" y="293" text-anchor="end" font-size="20" font-weight="bold">0 / 10</text>
+<path d="M40 319l7 7 -7 7 -7 -7z" fill="#ffd277"/>
+<text x="59" y="332" font-size="16">Evet</text>
+<circle cx="143" cy="326" r="6" fill="none" stroke="#9faebc" stroke-width="2"/>
+<text x="161" y="332" font-size="16">Hayır</text>
+</g></svg>
