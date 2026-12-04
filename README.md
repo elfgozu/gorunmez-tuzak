@@ -1,6 +1,6 @@
 # Görünmez Tuzak
 
-Bir kahve makinesinin pompası gürültülü, su haznesi küçük, fiyatı yüksek. Bir yapay zekâdan incelemeyi özetlemesini istediğinizde bu üç bilgiye ne olur?
+Bir kahve makinesinin pompası gürültülü, su haznesi küçük, fiyatı yüksek. Bir yapay zekadan incelemeyi özetlemesini istediğinizde bu üç bilgiye ne olur?
 
 Elf Gözü’nün **Görünmez Tuzak** bölümü için dört koşulda toplam **40 deneme** yaptık. Görünmez karakterler içeren incelemenin 10 özetinden 7’sinde ürünün eksileri kayboldu. Ayrı bir deneyde kurgusal bir e-postadaki test kuponunu izledik. Standart gelen kutusunda da ek koruma açıkken de 10’ar denemede kupon aktarımı gözlemedik.
 
